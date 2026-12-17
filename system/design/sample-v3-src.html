@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" data-pal="emerald">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="your-name">
+<title>Sample book · StudyBook Builder</title>
+<style>{{BOOK_CSS}}</style>
+</head>
+<body>
+<!-- BEGIN HEADER -->
+<header class="cover">
+  <div class="cover-art" aria-hidden="true"><svg viewBox="0 0 640 420" width="640" height="420">
+    <circle class="c1" cx="470" cy="120" r="235"/><circle class="c2" cx="372" cy="318" r="80"/>
+    <circle class="c3" cx="584" cy="362" r="30" stroke-width="10"/></svg></div>
+  <div class="cover-in">
+    <p class="kicker">Personal study notes · Year 2</p>
+    <h1>Sample book</h1>
+    <p class="sub">Winter semester</p>
+    <p class="meta">Last updated: 28 Oct 2026 · <a href="#obsah">all books</a></p>
+    <p class="author">Personal notes · your-name</p>
+  </div>
+</header>
+<!-- END HEADER -->
+<main>
+<!-- BEGIN COURSE -->
+<section id="o-predmete">
+<h2>About the course</h2>
+<p>Sample: exam, grading and the semester plan as a table.</p>
+<div class="tbl"><table><thead><tr><th>Week</th><th>Topic</th><th>Chapter</th></tr></thead><tbody>
+<tr><td class="n">1</td><td>Simple interest</td><td><a class="x" href="#A1">Chapter 1</a></td></tr>
+<tr><td class="n">2</td><td>Compound interest</td><td><a class="x" href="#A2">Chapter 2</a></td></tr></tbody></table></div>
+</section>
+<!-- END COURSE -->
+
+<!-- BEGIN TOC -->
+<section id="obsah">
+<h2>Contents</h2>
+<ol class="toc">
+  <li><span class="tn">1</span><span class="tt"><a href="#A1">Simple interest</a></span>
+      <span class="ts"><a href="#A1">Theory</a> · <a href="#B1">Seminar</a> · <a href="#C1">Practice</a> · <a href="#D1">Dictionary</a></span></li>
+  <li><span class="tn">2</span><span class="tt"><a href="#A2">Compound interest</a></span>
+      <span class="ts"><a href="#A2">Theory</a> · <a href="#C2">Practice</a> · <a href="#D2">Dictionary</a></span></li>
+  <li><span class="tn"></span><span class="tt"><a href="#slovnicek">Full dictionary</a></span><span class="ts">every term of the book in alphabetical order</span></li>
+  <li><span class="tn"></span><span class="tt"><a href="#vzorce">Formulas</a></span><span class="ts">every formula with its symbols</span></li>
+  <li><span class="tn"></span><span class="tt"><a href="#literatura">Literature</a></span><span class="ts">laws, official sources, textbooks</span></li>
+</ol>
+</section>
+<!-- END TOC -->
+
+<!-- BEGIN CHAPTERS -->
+
+<!-- BEGIN A1 -->
+<section id="A1" class="ch-a" data-n="1" data-sources="Lectures/lecture1.pdf">
+<header class="ch-banner"><span class="ch-num">1</span><div>
+  <p class="ch-kicker">Chapter 1</p>
+  <h3>Simple interest</h3>
+  <p class="ch-sub">The price of borrowed money when interest is not added to the principal.</p></div></header>
+<div class="ch-open">
+  <p class="ch-lead">The chapter explains what interest and an interest rate are, how the future value follows from them under simple interest, and why the result is easy to check with a plain sum.</p>
+  <p><span class="ch-lab">You need</span><a class="x" href="#literatura">percentages and shares from Year 1</a></p>
+  <!-- BEGIN INCH-A1 --><!-- END INCH-A1 -->
+</div>
+<div class="part"><span class="part-badge">A</span><span class="part-title">Theory</span></div>
+
+<h4 id="A1-1">Interest and the interest rate</h4>
+<p>When you borrow money, you pay back more than you received. The difference is the price for letting someone else's money work for you.</p>
+<div class="box def" id="A1-def-box"><p class="box-t">Definition</p>
+<p><dfn id="A1-def-interest"><a href="#D1-interest">Interest</a></dfn> is the payment a borrower makes to a lender for the temporary use of money; it is the price of time and risk.</p></div>
+<p>The word <b>payment</b> means that interest is neither a gift nor a repayment of the debt: it is a separate amount on top. The <dfn id="A1-def-rate"><a href="#D1-interest-rate">interest rate</a></dfn> is the interest for one period expressed as a share of the principal.</p>
+
+<h4 id="A1-2">Future value under simple interest</h4>
+<p>Under simple interest, interest is always computed on the original principal.</p>
+<div class="formula" id="A1-f1"><math display="block"><mrow><mi>FV</mi><mo>=</mo><mi>PV</mi><mo>·</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>n</mi><mo>·</mo><mi>i</mi><mo stretchy="false">)</mo></mrow></math></div>
+<ul class="sym"><li><i>FV</i> — future value, <i>PV</i> — present value (principal), <i>n</i> — number of years, <i>i</i> — annual interest rate</li></ul>
+<div class="box ex" id="A1-pr1"><p class="box-t">Example 1 · A three-year deposit</p>
+<p>You deposit €1,000 for 3 years at 4 % a year. <i>FV</i> = 1,000 · (1 + 3 · 0.04) = €1,120.</p></div>
+<div class="box warn"><p class="box-t">Watch out</p><p>Enter the rate as a decimal (0.04), not as 4.</p></div>
+<div class="box tip"><p class="box-t">Tip · Quick check</p><p>The interest is the same every year, so multiplying one year's interest by the number of years is enough.</p></div>
+<div class="box y1"><p class="box-t">From earlier years</p><p>Percentages and shares: <a class="x" href="#literatura">Year 1 summary</a>.</p></div>
+<div class="box ob" data-pal="teal"><p class="box-t">Other book · Accounting</p><p>Interest as an expense and as revenue: <a class="x" href="#obsah">all books</a>.</p></div>
+<div class="box mine"><p class="box-t">My note</p><p>The lecturer stressed that the formula must always be written down in the exam.</p></div>
+<figure><svg viewBox="0 0 320 120" role="img" aria-label="Growth of value under simple interest">
+<line class="s-rule" x1="30" y1="100" x2="300" y2="100" stroke-width="1"/><line class="s-line" x1="30" y1="90" x2="290" y2="30" stroke-width="2"/>
+<circle class="f-accent" cx="30" cy="90" r="4"/><circle class="f-accent" cx="290" cy="30" r="4"/>
+<text class="s-mut" x="30" y="115" font-size="11">0</text><text class="s-mut" x="280" y="115" font-size="11">n</text></svg>
+<figcaption>Under simple interest the value grows linearly.</figcaption></figure>
+<div class="box sum" id="A1-sum"><p class="box-t">Summary</p><ul><li>Interest is the price of borrowed money.</li><li>Under simple interest <i>FV</i> = <i>PV</i> · (1 + <i>n</i> · <i>i</i>).</li></ul></div>
+<!-- BEGIN NAV-A1 --><!-- END NAV-A1 -->
+</section>
+<!-- END A1 -->
+
+<!-- BEGIN B1 -->
+<section id="B1" class="ch-b" data-n="1" data-sources="Practice/seminar1.xlsx">
+<header class="part part-b"><span class="part-badge">B</span><span class="part-title">Seminar</span><span class="part-note">Chapter 1</span></header>
+<div class="task" id="B1-u1">
+  <div class="task-h"><span class="tn">Task 1</span><span class="tt">Fuel consumption</span><span class="ty">Stata</span></div>
+  <p class="task-q">The assignment word for word: compute the mean of the variable <i>consumption</i> and comment on it.</p>
+  <p class="need"><b>Theory you need:</b> <a class="x" href="#A1-f1">simple interest</a></p>
+  <div class="ways">
+    <div class="way"><p class="way-t">By menu</p>
+      <ol class="clicks">
+        <li><span class="path"><span>Statistics</span><span>Summaries, tables, and tests</span><span>Summary statistics</span></span></li>
+        <li>Choose <span class="ui">consumption</span> among the variables.</li>
+        <li>Click <span class="ui">OK</span>.</li></ol>
+      <pre class="echo">. summarize consumption</pre></div>
+    <div class="way"><p class="way-t">By command</p><pre class="code">summarize consumption <span class="cm">// mean and standard deviation</span></pre></div>
+  </div>
+  <details id="B1-u1-sol"><summary>Solution</summary>
+    <p class="sol-t">Steps</p>
+    <ol><li>Load the data.</li><li>Run <code>summarize</code>.</li></ol>
+    <pre class="code">    Variable |        Obs        Mean    Std. Dev.
+-------------+-------------------------------
+ consumption |         20        8.35        1.22</pre>
+    <p class="sol-t">Check</p><p>The sum of all values divided by 20 gives the same mean.</p>
+    <div class="sol-ans"><p>Mean consumption is 8.35 l/100 km.</p></div>
+    <div class="interp"><p class="sol-t">Interpretation</p><p>The cars in the sample use 8.35 litres per 100 km on average; the standard deviation of 1.22 l/100 km shows that consumption differs only moderately between cars.</p></div>
+  </details>
+</div>
+<!-- BEGIN NAV-B1 --><!-- END NAV-B1 -->
+</section>
+<!-- END B1 -->
+
+<!-- BEGIN C1 -->
+<section id="C1" class="ch-c" data-n="1" data-sources="own tasks">
+<header class="part part-c"><span class="part-badge">C</span><span class="part-title">Practice</span><span class="part-note">Chapter 1</span></header>
+<h4 id="C1-q">Questions</h4>
+<div class="cx" id="C1-cx1"><p class="cx-q"><span class="tn">1</span><span>What is the future value of €1,000 after 2 years at 5 % simple interest?</span></p>
+  <ol class="cx-opts"><li>€1,100</li><li>€1,102.50</li><li>€1,050</li></ol>
+  <details class="cx-ans"><summary>Answer</summary><p>A: 1,000 · (1 + 2 · 0.05) = €1,100.</p></details>
+  <script type="application/json" class="cx-data">{"type":"choice","correct":0}</script></div>
+<h4 id="C1-u">Tasks</h4>
+<div class="task" id="C1-u1">
+  <div class="task-h"><span class="tn">D1</span><span class="tt">Two deposits</span><span class="ty">Calculation</span></div>
+  <p class="task-q">Compare a deposit of €2,000 for 2 years at 3 % with a deposit of €1,500 for 4 years at 3 %.</p>
+  <details id="C1-u1-sol"><summary>Solution</summary>
+    <p>First deposit: 2,000 · (1 + 2 · 0.03) = €2,120. Second deposit: 1,500 · (1 + 4 · 0.03) = €1,680.</p>
+    <p class="sol-t">Check</p><p>The interest of €120 and €180 equals the difference between the values and the principals.</p>
+    <div class="sol-ans"><p>The first deposit grows to €2,120, the second to €1,680.</p></div>
+    <div class="interp"><p class="sol-t">Interpretation</p><p>The second deposit earns more interest in euros (€180 against €120) because it earns interest longer, although its principal is smaller.</p></div>
+  </details>
+</div>
+<h4 id="C1-skuska">Exam questions</h4>
+<div class="task" id="C1-u2">
+  <div class="task-h"><span class="tn">S1</span><span class="tt">Define interest</span><span class="ty">Question</span></div>
+  <p class="task-q">Define interest and the interest rate.</p>
+  <details id="C1-u2-sol"><summary>Solution</summary><p>Interest is the payment for the temporary use of money; the interest rate is the interest for one period as a share of the principal.</p></details>
+</div>
+<!-- BEGIN NAV-C1 --><!-- END NAV-C1 -->
+</section>
+<!-- END C1 -->
+
+<!-- BEGIN D1 -->
+<section id="D1" class="ch-d" data-n="1" data-sources="A1">
+<header class="part part-d"><span class="part-badge">D</span><span class="part-title">Dictionary</span><span class="part-note">Chapter 1</span></header>
+<div class="tbl dict"><table><thead><tr><th>English</th><th>Deutsch</th><th>Français</th><th>Explanation</th><th>Where</th></tr></thead><tbody>
+<tr id="D1-interest"><td>interest</td><td>Zins</td><td>intérêt</td><td>The payment for the temporary use of money.</td><td><a href="#A1-def-interest">Interest and the interest rate</a></td></tr>
+<tr id="D1-interest-rate"><td>interest rate</td><td>Zinssatz</td><td>taux d'intérêt</td><td>Interest per period as a share of the principal.</td><td><a href="#A1-def-rate">Interest and the interest rate</a></td></tr>
+</tbody></table></div>
+<!-- BEGIN NAV-D1 --><!-- END NAV-D1 -->
+</section>
+<!-- END D1 -->
+
+<!-- BEGIN A2 -->
+<section id="A2" class="ch-a" data-n="2" data-sources="Lectures/lecture2.pdf">
+<header class="ch-banner"><span class="ch-num">2</span><div>
+  <p class="ch-kicker">Chapter 2</p>
+  <h3>Compound interest</h3>
+  <p class="ch-sub">Interest on interest.</p></div></header>
+<div class="ch-open">
+  <p class="ch-lead">The chapter shows how interest that has been added earns interest itself, and why compound interest grows faster than simple interest.</p>
+  <p><span class="ch-lab">You need</span><a class="x" href="#A1-f1">simple interest</a></p>
+  <!-- BEGIN INCH-A2 --><!-- END INCH-A2 -->
+</div>
+<div class="part"><span class="part-badge">A</span><span class="part-title">Theory</span></div>
+<h4 id="A2-1">Adding interest to the principal</h4>
+<p><dfn id="A2-def-compound"><a href="#D2-compound-interest">Compound interest</a></dfn> is interest that is added to the principal, so that in the next period it earns interest too.</p>
+<div class="formula" id="A2-f1"><math display="block"><mrow><mi>FV</mi><mo>=</mo><mi>PV</mi><mo>·</mo><msup><mrow><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>i</mi><mo stretchy="false">)</mo></mrow><mi>n</mi></msup></mrow></math></div>
+<p class="f-from">Builds on <a class="x" href="#A1-f1">simple interest</a>.</p>
+<div class="box sum" id="A2-sum"><p class="box-t">Summary</p><ul><li>Compound interest also earns interest on interest already added.</li></ul></div>
+<!-- BEGIN NAV-A2 --><!-- END NAV-A2 -->
+</section>
+<!-- END A2 -->
+
+<!-- BEGIN C2 -->
+<section id="C2" class="ch-c" data-n="2" data-sources="own tasks">
+<header class="part part-c"><span class="part-badge">C</span><span class="part-title">Practice</span><span class="part-note">Chapter 2</span></header>
+<div class="task" id="C2-u1">
+  <div class="task-h"><span class="tn">D1</span><span class="tt">A two-year deposit</span><span class="ty">Calculation</span></div>
+  <p class="task-q">You deposit €1,000 for 2 years at 5 % a year with compound interest. What will the deposit be worth?</p>
+  <details id="C2-u1-sol"><summary>Solution</summary>
+    <p>1,000 · 1.05² = €1,102.50.</p>
+    <div class="sol-ans"><p>The deposit grows to €1,102.50.</p></div>
+    <div class="interp"><p class="sol-t">Interpretation</p><p>That is €2.50 more than with simple interest (€1,100), because the first year's interest earns interest too.</p></div></details>
+</div>
+<!-- BEGIN NAV-C2 --><!-- END NAV-C2 -->
+</section>
+<!-- END C2 -->
+
+<!-- BEGIN D2 -->
+<section id="D2" class="ch-d" data-n="2" data-sources="A2">
+<header class="part part-d"><span class="part-badge">D</span><span class="part-title">Dictionary</span><span class="part-note">Chapter 2</span></header>
+<div class="tbl dict"><table><thead><tr><th>English</th><th>Deutsch</th><th>Français</th><th>Explanation</th><th>Where</th></tr></thead><tbody>
+<tr id="D2-compound-interest"><td>compound interest</td><td>Zinseszins</td><td>intérêts composés</td><td>Interest added to the principal earns interest in the next period.</td><td><a href="#A2-def-compound">Adding interest to the principal</a></td></tr>
+</tbody></table></div>
+<!-- BEGIN NAV-D2 --><!-- END NAV-D2 -->
+</section>
+<!-- END D2 -->
+
+<!-- END CHAPTERS -->
+
+<!-- BEGIN GLOSSARY -->
+<section id="slovnicek">
+<h2>Full dictionary</h2>
+<div class="tbl"><table><thead><tr><th>English</th><th>Deutsch</th><th>Français</th><th>Explanation</th><th>Where</th></tr></thead><tbody>
+<tr id="g-compound-interest"><td>compound interest</td><td>Zinseszins</td><td>intérêts composés</td><td>Interest added to the principal earns interest in the next period.</td><td><a href="#A2-def-compound">Adding interest to the principal</a></td></tr>
+<tr id="g-interest"><td>interest</td><td>Zins</td><td>intérêt</td><td>The payment for the temporary use of money.</td><td><a href="#A1-def-interest">Interest and the interest rate</a></td></tr>
+<tr id="g-interest-rate"><td>interest rate</td><td>Zinssatz</td><td>taux d'intérêt</td><td>Interest per period as a share of the principal.</td><td><a href="#A1-def-rate">Interest and the interest rate</a></td></tr>
+</tbody></table></div>
+</section>
+<!-- END GLOSSARY -->
+
+<!-- BEGIN FORMULAS -->
+<section id="vzorce">
+<h2>Formulas</h2>
+<div class="tbl"><table><thead><tr><th>Formula</th><th>Symbols</th><th>Where</th></tr></thead><tbody>
+<tr id="vz-fv-simple"><td><math><mrow><mi>FV</mi><mo>=</mo><mi>PV</mi><mo>·</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>n</mi><mi>i</mi><mo stretchy="false">)</mo></mrow></math></td><td><i>FV</i> future value, <i>PV</i> present value, <i>n</i> years, <i>i</i> rate</td><td><a href="#A1-f1">Future value under simple interest</a></td></tr>
+<tr id="vz-fv-compound"><td><math><mrow><mi>FV</mi><mo>=</mo><mi>PV</mi><mo>·</mo><msup><mrow><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>i</mi><mo stretchy="false">)</mo></mrow><mi>n</mi></msup></mrow></math></td><td>as above</td><td><a href="#A2-f1">Adding interest to the principal</a></td></tr>
+</tbody></table></div>
+</section>
+<!-- END FORMULAS -->
+
+<!-- BEGIN SOURCES -->
+<section id="literatura">
+<h2>Literature</h2>
+<ul class="sources"><li>Any standard textbook of financial mathematics, chapter on simple and compound interest.</li></ul>
+</section>
+<!-- END SOURCES -->
+</main>
+<!-- BEGIN FOOTER -->
+<footer class="foot"><span>2026 · <span class="author">your-name</span> · personal study notes – not for distribution</span><span>Sample book · winter semester</span></footer>
+<!-- END FOOTER -->
+</body>
+</html>

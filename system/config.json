@@ -1,0 +1,7 @@
+{
+  "author": "your-name",
+  "language": "en",
+  "toolsBook": "Tools.html",
+  "notSubjects": ["Reference", "Books", "_system"],
+  "trackedExtra": ["PastExams", "Extra"]
+}

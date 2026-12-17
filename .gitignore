@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+*.log
+# a study folder must never be committed
+Books/
+Reference/
+PastExams/
+Extra/
